@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="640" viewBox="0 0 1280 640" role="img" aria-label="SleekCatcher — a sleek manual Pokémon GO companion for Android">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/><stop offset="0.55" stop-color="#161b22"/><stop offset="1" stop-color="#21262d"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff7b72"/><stop offset="0.5" stop-color="#f0f6fc"/><stop offset="1" stop-color="#79c0ff"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="10" stdDeviation="14" flood-color="#000" flood-opacity="0.45"/></filter>
+  </defs>
+  <rect width="1280" height="640" fill="url(#bg)"/>
+  <circle cx="1120" cy="70" r="260" fill="#ff7b72" opacity="0.10"/>
+  <circle cx="120" cy="590" r="300" fill="#79c0ff" opacity="0.10"/>
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" fill="#8b949e" font-size="20" opacity="0.75">
+    <text x="72" y="92">$ sleekcatcher --transfer</text>
+    <text x="72" y="560">manual · companion · transfer</text>
+  </g>
+  <g filter="url(#shadow)">
+    <rect x="430" y="150" width="420" height="150" rx="36" fill="#0d1117" stroke="url(#accent)" stroke-width="3"/>
+    <circle cx="640" cy="225" r="54" fill="#f0f6fc"/>
+    <path d="M586 225 a54 54 0 0 1 108 0 z" fill="#e5534b"/>
+    <rect x="586" y="219" width="108" height="12" fill="#0d1117"/>
+    <circle cx="640" cy="225" r="16" fill="#f0f6fc" stroke="#0d1117" stroke-width="8"/>
+  </g>
+  <text x="640" y="410" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="84" font-weight="800" fill="#f0f6fc">Sleek<tspan fill="url(#accent)">Catcher</tspan></text>
+  <text x="640" y="468" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" fill="#c9d1d9">a sleek manual Pokémon GO companion for Android</text>
+  <text x="640" y="530" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="24" fill="#8b949e">transfer helper · by Cali · FOSS</text>
+</svg>
